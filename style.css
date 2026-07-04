@@ -1,0 +1,425 @@
+/* ==========================================================
+   Maintenance Wacht
+   Version 1.0
+   Scania Oudsbergen
+========================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    background:#07111f;
+
+    color:white;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    padding:25px;
+
+}
+
+.container{
+
+    width:100%;
+    max-width:520px;
+
+}
+
+/* ---------------- HEADER ---------------- */
+
+header{
+
+    text-align:center;
+
+    margin-bottom:28px;
+
+}
+
+.logo{
+
+    font-size:58px;
+
+    margin-bottom:12px;
+
+}
+
+h1{
+
+    font-size:32px;
+
+    font-weight:800;
+
+    letter-spacing:.5px;
+
+}
+
+.subtitle{
+
+    color:#9db0c6;
+
+    margin-top:8px;
+
+    font-size:15px;
+
+}
+
+/* ---------------- CARD ---------------- */
+
+.status-card{
+
+    background:#10263d;
+
+    border-radius:22px;
+
+    padding:28px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    overflow:hidden;
+
+    text-align:center;
+
+    transition:.35s;
+
+}
+
+.status-badge{
+
+    display:inline-block;
+
+    background:#1f8cff;
+
+    color:white;
+
+    padding:8px 18px;
+
+    border-radius:999px;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+}
+
+.status-green{
+
+    background:#19c37d;
+
+}
+
+.status-red{
+
+    background:#ef4444;
+
+}
+
+#statusTitle{
+
+    margin-top:22px;
+
+    font-size:30px;
+
+    font-weight:800;
+
+}
+
+.date{
+
+    margin-top:20px;
+
+    color:#bfc9d6;
+
+    font-size:18px;
+
+}
+
+.clock{
+
+    margin-top:10px;
+
+    font-size:44px;
+
+    font-weight:700;
+
+}
+
+/* ---------------- PERSON ---------------- */
+
+.person-card{
+
+    background:#10263d;
+
+    border-radius:22px;
+
+    margin-top:22px;
+
+    padding:28px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    overflow:hidden;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.30);
+
+}
+
+.person-name{
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.person-phone{
+
+    margin-top:10px;
+
+    color:#cbd5e1;
+
+    font-size:20px;
+
+}
+
+.call-button{
+
+    display:block;
+
+    margin-top:26px;
+
+    background:#19c37d;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:18px;
+
+    border-radius:16px;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    box-shadow:0 10px 30px rgba(25,195,125,.45);
+
+    transition:.25s;
+
+}
+
+.call-button:hover{
+
+    transform:scale(1.03);
+
+}
+
+/* ---------------- OFFICE ---------------- */
+
+.office-card{
+
+    display:none;
+
+    margin-top:22px;
+
+    background:#10263d;
+
+    border-radius:22px;
+
+    padding:25px;
+
+}
+
+.office-card h3{
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+}
+
+.office-card p{
+
+    color:#bfc9d6;
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+    line-height:1.5;
+
+}
+
+.office-button{
+
+    display:block;
+
+    width:100%;
+
+    margin-bottom:12px;
+
+    background:#1f8cff;
+
+    color:white;
+
+    text-decoration:none;
+
+    text-align:center;
+
+    padding:16px;
+
+    border-radius:14px;
+
+    font-weight:700;
+
+}
+
+/* ---------------- PLANNING ---------------- */
+
+.planning{
+
+    margin-top:22px;
+
+    background:#10263d;
+
+    border-radius:18px;
+
+    padding:18px;
+
+}
+
+summary{
+
+    cursor:pointer;
+
+    font-weight:700;
+
+    font-size:18px;
+
+}
+
+#planningList{
+
+    margin-top:18px;
+
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer{
+
+    margin-top:35px;
+
+    text-align:center;
+
+    color:#8ea4bc;
+
+    font-size:13px;
+
+}
+
+/*================ HERO ================*/
+
+.hero{
+
+text-align:center;
+
+margin-bottom:35px;
+
+}
+
+.hero-logo{
+
+width:95px;
+
+height:95px;
+
+margin:auto;
+
+border-radius:50%;
+
+background:linear-gradient(145deg,#1f8cff,#10263d);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:50px;
+
+box-shadow:0 0 35px rgba(31,140,255,.35);
+
+margin-bottom:18px;
+
+}
+
+.hero span{
+
+display:block;
+
+margin-top:10px;
+
+font-size:13px;
+
+letter-spacing:2px;
+
+color:#7f93ab;
+
+text-transform:uppercase;
+
+}
+
+.call-button:active{
+
+    transform:scale(.97);
+
+}
+
+@keyframes pulse{
+
+0%{
+
+box-shadow:0 0 0 0 rgba(25,195,125,.45);
+
+}
+
+70%{
+
+box-shadow:0 0 0 18px rgba(25,195,125,0);
+
+}
+
+100%{
+
+box-shadow:0 0 0 0 rgba(25,195,125,0);
+
+}
+
+}
+
+.status-green{
+
+animation:pulse 2.8s infinite;
+
+}
+
